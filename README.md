@@ -55,7 +55,7 @@ IT の問題に答えながら学べるクイズアプリです（iPhone / iPad�
 | パターン2 | SwiftUI | Swift Concurrency |
 
 - 問題は公開 API（QuizAPI）から取得し、挑戦の結果と成績は端末に保存してオフラインで見返せます
-- リポジトリ: 公開準備中
+- リポジトリ: [yosshi0127-ios/QuizProject](https://github.com/yosshi0127-ios/QuizProject)
 - 技術: Swift / UIKit / SwiftUI / Alamofire / Realm / GRDB
 - 時期: 2023年
 
