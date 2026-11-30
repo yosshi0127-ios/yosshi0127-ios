@@ -42,7 +42,7 @@ iOS エンジニアです。Swift / SwiftUI でのアプリ開発と、設計・
 | DI | live / preview / test の3値を登録する。Preview は安全な実装で動き、テストは差し替え忘れをすぐ検知する |
 | 規約の強制 | SwiftLint の custom rules とスクリプトで、層の違反・注入点の違反・DI の登録漏れを CI で落とす |
 
-- リポジトリ: 公開準備中
+- リポジトリ: [yosshi0127-ios/SwiftArchitectureSample](https://github.com/yosshi0127-ios/SwiftArchitectureSample)
 - 技術: Swift 6（strict concurrency）/ SwiftUI / swift-dependencies / SwiftLint / GitHub Actions
 
 ### QuizProject
